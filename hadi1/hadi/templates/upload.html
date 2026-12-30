@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>uploads</title>
+</head>
+<body>
+    {% if added %}
+    	{% for link in added %}
+            <a href="{{ link }}">{{ link }} added</a>
+        {% endfor %}
+    {% else %}
+        <h1>no new link</h1>
+    {% endif %}
+
+</body>
+</html>
